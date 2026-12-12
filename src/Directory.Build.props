@@ -6,4 +6,13 @@
 		<UseArtifactsOutput>true</UseArtifactsOutput>
 		<ArtifactsPath>$(MSBuildThisFileDirectory)artifacts</ArtifactsPath>
 	</PropertyGroup>
+	<PropertyGroup>
+		<VersionPrefix>0.11.4</VersionPrefix>
+		<VersionSuffix></VersionSuffix>
+		<TargetFramework>net11.0</TargetFramework>
+		<LangVersion>15</LangVersion>
+		<Nullable>enable</Nullable>
+		<Features>runtime-async=on</Features>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
 </Project>

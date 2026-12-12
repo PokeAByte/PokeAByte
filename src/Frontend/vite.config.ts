@@ -16,7 +16,7 @@ export default defineConfig({
         '__POKEABYTE_VERSION__': JSON.stringify(version)
     },
 	build: {
-		target: ["safari17.2"]
+		target: ["safari18.2"]
 	},
 	resolve: {
 		alias: {
