@@ -1,4 +1,3 @@
-using System.Net.Http.Json;
 using System.Text.Json;
 using Microsoft.Extensions.Logging;
 using PokeAByte.Domain;
@@ -6,7 +5,7 @@ using PokeAByte.Domain.Interfaces;
 using PokeAByte.Domain.Models;
 using PokeAByte.Domain.Models.Mappers;
 
-public class DownloadService : IDownloadService
+public sealed class DownloadService : IDownloadService
 {
     private static string GithubSettingsFile = Path.Combine(
         BuildEnvironment.ConfigurationDirectory,

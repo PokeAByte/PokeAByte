@@ -6,7 +6,7 @@ using PokeAByte.Protocol;
 
 namespace PokeAByte.Infrastructure.Drivers.PokeAProtocol;
 
-public class PokeAProtocolDriver : IPokeAByteDriver, IPokeAByteFreezeDriver
+public sealed class PokeAProtocolDriver : IPokeAByteDriver, IPokeAByteFreezeDriver
 {
     public string ProperName => "PokeAProtocol";
     public bool SupportsFreeze => false;

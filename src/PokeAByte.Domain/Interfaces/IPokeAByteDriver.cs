@@ -2,7 +2,7 @@ using PokeAByte.Domain.Models;
 
 namespace PokeAByte.Domain.Interfaces;
 
-public class BlockData
+public sealed class BlockData
 {
     public MemoryAddress Start { get; set; }
     public Memory<byte> Data { get; set; }

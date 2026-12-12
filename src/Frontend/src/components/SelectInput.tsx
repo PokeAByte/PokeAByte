@@ -145,7 +145,7 @@ export function SelectInput<Value>(props: SelectInputProps<Value, SelectOption<V
 				readOnly={props.isReadonly}
 				ref={inputRef}
 			/>
-			<menu role="combobox">
+			<menu role="listbox">
 				<div ref={optionsContainer}>
 					{filteredOptions.map((x, index) =>
 						<button

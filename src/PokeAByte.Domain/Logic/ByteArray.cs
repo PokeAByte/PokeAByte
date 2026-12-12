@@ -2,7 +2,7 @@ using PokeAByte.Domain.Interfaces;
 
 namespace PokeAByte.Domain.Logic;
 
-public class ByteArray : IByteArray
+public sealed class ByteArray : IByteArray
 {
     public ByteArray(MemoryAddress startingAddress, byte[] data)
     {

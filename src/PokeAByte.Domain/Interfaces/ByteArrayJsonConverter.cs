@@ -6,7 +6,7 @@ namespace PokeAByte.Domain.Interfaces;
 [JsonSerializable(typeof(byte))]
 public partial class ConverterContext : JsonSerializerContext;
 
-public class ByteArrayJsonConverter : JsonConverter<byte[]>
+public sealed class ByteArrayJsonConverter : JsonConverter<byte[]>
 {
     public override byte[] Read(
         ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)

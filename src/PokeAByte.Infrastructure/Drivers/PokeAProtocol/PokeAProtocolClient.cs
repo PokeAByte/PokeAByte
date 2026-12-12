@@ -7,7 +7,7 @@ using PokeAByte.Infrastructure.SharedMemory;
 
 namespace PokeAByte.Infrastructure.Drivers.PokeAProtocol;
 
-public class PokeAProtocolClient : IDisposable
+public sealed class PokeAProtocolClient : IDisposable
 {
     private IPEndPoint _remoteEndpoint = new IPEndPoint(IPAddress.Parse("127.0.0.1"), 55356);
     private UdpClient _client;

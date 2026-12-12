@@ -3,7 +3,7 @@ using PokeAByte.Web.Json;
 
 namespace PokeAByte.Web.Models;
 
-public record SetPropertyValueRequest
+public sealed record SetPropertyValueRequest
 {
     /// <summary>
     /// The path of the property

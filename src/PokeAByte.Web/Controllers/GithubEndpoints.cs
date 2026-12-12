@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using PokeAByte.Domain.Interfaces;
+using PokeAByte.Domain.Models;
 
 namespace PokeAByte.Web;
 

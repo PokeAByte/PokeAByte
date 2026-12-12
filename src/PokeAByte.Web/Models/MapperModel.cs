@@ -5,7 +5,7 @@ namespace PokeAByte.Web.Models;
 /// <summary>
 /// Model describing the currently loaded mapper.
 /// </summary>
-public record MapperModel
+public sealed record MapperModel
 {
     /// <summary>
     /// Mapper meta data.

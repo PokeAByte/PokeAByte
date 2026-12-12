@@ -3,7 +3,7 @@ using PokeAByte.Domain.Interfaces;
 
 namespace PokeAByte.Domain.Models.Mappers;
 
-public record InstalledMapper(
+public sealed record InstalledMapper(
     string DisplayName,
     string Path,
     string? Version,

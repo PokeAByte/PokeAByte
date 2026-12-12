@@ -6,10 +6,10 @@ using PokeAByte.Domain.Interfaces;
 using PokeAByte.Domain.Models;
 using PokeAByte.Domain.Models.Mappers;
 
-internal record AbsoluteMapperPaths(string Xml, string? Script);
+internal sealed record AbsoluteMapperPaths(string Xml, string? Script);
 
 
-public class MapperService : IMapperService
+public sealed class MapperService : IMapperService
 {
     public static string MapperArchivePath = Path.Combine(BuildEnvironment.ConfigurationDirectory, "MapperArchives");
     public static string MapperDirectory = Path.Combine(BuildEnvironment.ConfigurationDirectory, "Mappers");

@@ -5,7 +5,7 @@ using Jint.Runtime.Interop;
 
 namespace PokeAByte.Domain;
 
-internal class JintUnit8ArrayConverter : IObjectConverter
+internal sealed class JintUnit8ArrayConverter : IObjectConverter
 {
     public bool TryConvert(Engine engine, object value, [NotNullWhen(true)] out JsValue? result)
     {

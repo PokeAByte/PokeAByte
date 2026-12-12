@@ -9,7 +9,7 @@ namespace PokeAByte.Infrastructure.Drivers.UdpPolling;
 /// <summary>
 /// A wrapper around <see cref="UdpClient"/> for talking to retroarch (and other compatible emulators).
 /// </summary>
-public class RetroArchUdpClient : IDisposable
+public sealed class RetroArchUdpClient : IDisposable
 {
     private static byte[] _readResponseStart = Encoding.ASCII.GetBytes("READ_CORE_MEMORY");
     private UdpClient? _client;

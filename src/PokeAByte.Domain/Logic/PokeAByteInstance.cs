@@ -12,7 +12,7 @@ using PokeAByte.Domain.PokeAByteProperties;
 
 namespace PokeAByte.Domain.Logic;
 
-public class PokeAByteInstance : IPokeAByteInstance
+public sealed class PokeAByteInstance : IPokeAByteInstance
 {
     private readonly ILogger<PokeAByteInstance> _logger;
     private BlockData[] _transferBlocks;

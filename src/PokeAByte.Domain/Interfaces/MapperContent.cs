@@ -6,4 +6,4 @@ public enum MapperFileType : byte
     Local
 }
 
-public record MapperContent(string Path, string Xml, string? ScriptPath, string? ScriptRoot);
+public sealed record MapperContent(string Path, string Xml, string? ScriptPath, string? ScriptRoot);

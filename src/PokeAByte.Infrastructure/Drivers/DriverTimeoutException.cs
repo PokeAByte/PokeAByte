@@ -1,6 +1,6 @@
 namespace PokeAByte.Infrastructure;
 
-public class DriverTimeoutException : Exception
+public sealed class DriverTimeoutException : Exception
 {
     public uint MemoryAddress { get; }
 

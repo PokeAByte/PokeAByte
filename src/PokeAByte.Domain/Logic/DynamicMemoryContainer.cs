@@ -2,7 +2,7 @@ using PokeAByte.Domain.Interfaces;
 
 namespace PokeAByte.Domain.Logic;
 
-public class DynamicMemoryContainer : IMemoryNamespace
+public sealed class DynamicMemoryContainer : IMemoryNamespace
 {
     public IList<IByteArray> Fragments { get; } = new List<IByteArray>();
     public bool IsDirty { get; private set; } = false;

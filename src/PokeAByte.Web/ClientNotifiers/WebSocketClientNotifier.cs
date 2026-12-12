@@ -6,7 +6,7 @@ using PokeAByte.Web.Models;
 
 namespace PokeAByte.Web.ClientNotifiers;
 
-public class WebSocketClientNotifier(IHubContext<UpdateHub> hubContext) : IClientNotifier
+public sealed class WebSocketClientNotifier(IHubContext<UpdateHub> hubContext) : IClientNotifier
 {
     private readonly IHubContext<UpdateHub> _hubContext = hubContext;
 

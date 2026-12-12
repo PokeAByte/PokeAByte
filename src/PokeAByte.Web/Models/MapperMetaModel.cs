@@ -10,7 +10,7 @@ namespace PokeAByte.Web.Models;
 /// <param name="GamePlatform"> The target platform of the mapper / game. </param>
 /// <param name="Version"> The version of the mapper, if applicable. </param>
 /// <param name="Path"> The path the mapper is saved under. </param>
-public record MapperMetaModel(Guid Id, string GameName, string GamePlatform, string? Version, string Path)
+public sealed record MapperMetaModel(Guid Id, string GameName, string GamePlatform, string? Version, string Path)
 {
     public static MapperMetaModel FromMapperSection(MetadataSection metadata)
         => new(metadata.Id, metadata.GameName, metadata.GamePlatform, metadata.Version, metadata.Path);

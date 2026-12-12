@@ -2,4 +2,4 @@
 
 namespace PokeAByte.Domain;
 
-public record ArchivedMapperFile(string Path, MapperFile Mapper);
+public sealed record ArchivedMapperFile(string Path, MapperFile Mapper);

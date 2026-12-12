@@ -3,7 +3,7 @@ using System.Text.Json.Serialization;
 
 namespace PokeAByte.Web.Json;
 
-public class ObjectToInferredTypesConverter : JsonConverter<object>
+public sealed class ObjectToInferredTypesConverter : JsonConverter<object>
 {
     public override object Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
     {

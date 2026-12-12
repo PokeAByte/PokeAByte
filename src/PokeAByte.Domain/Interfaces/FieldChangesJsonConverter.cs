@@ -3,7 +3,7 @@ using System.Text.Json.Serialization;
 
 namespace PokeAByte.Domain.Interfaces;
 
-public class FieldChangesJsonConverter : JsonConverter<FieldChanges>
+public sealed class FieldChangesJsonConverter : JsonConverter<FieldChanges>
 {
     public override FieldChanges Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
     {

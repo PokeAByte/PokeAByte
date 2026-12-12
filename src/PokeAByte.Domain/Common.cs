@@ -15,12 +15,12 @@ public enum EndianTypes : byte
 /// <param name="Name"> Name of the address block. </param>
 /// <param name="StartingAddress"> The start of the block. </param>
 /// <param name="EndingAddress"> The end of the block. </param>
-public record MemoryAddressBlock(string Name, MemoryAddress StartingAddress, MemoryAddress EndingAddress);
+public sealed record MemoryAddressBlock(string Name, MemoryAddress StartingAddress, MemoryAddress EndingAddress);
 
 /// <summary>
 /// Contains the key-value pairs for a mapper reference (aka "Glossary") collection.
 /// </summary>
-public class ReferenceItems
+public sealed class ReferenceItems
 {
     /// <summary>    
     /// The name of the reference collection.     
@@ -97,4 +97,4 @@ public class ReferenceItems
 /// </summary>
 /// <param name="Key"> They key for the reference value. </param>
 /// <param name="Value"> The reference value. </param>
-public record ReferenceItem(ulong Key, object? Value);
+public sealed record ReferenceItem(ulong Key, object? Value);

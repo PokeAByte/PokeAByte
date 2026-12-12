@@ -2,7 +2,7 @@
 
 namespace PokeAByte.Domain.Logic;
 
-public class PokeAByteMapper : IPokeAByteMapper, IDisposable
+public sealed class PokeAByteMapper : IPokeAByteMapper, IDisposable
 {
     public PokeAByteMapper(
         MetadataSection metadata,

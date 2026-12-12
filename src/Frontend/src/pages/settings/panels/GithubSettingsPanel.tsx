@@ -1,8 +1,7 @@
 
-import type { JSX, TargetedInputEvent } from "preact";
+import type { TargetedInputEvent, TargetedSubmitEvent } from "preact";
 import { useCallback, useEffect, useReducer, useRef, useState } from "preact/hooks";
 import { useAPI } from "@/hooks/useAPI";
-
 import { ConfirmationModal } from "@/components/ConfirmationModal";
 import { WideButton } from "@/components/WideButton";
 import { Panel } from "@/components/Panel";
@@ -79,7 +78,7 @@ export function GithubSettingsPanel() {
 			}
 		});
 	}
-	const onSubmit = (event: JSX.TargetedSubmitEvent<HTMLFormElement>) => {
+	const onSubmit = (event: TargetedSubmitEvent<HTMLFormElement>) => {
 		const formData = formRef.current ? new FormData(formRef.current) : null;
 		saveGitHubSettings({
 			owner: formData?.get("owner") as string ?? "",

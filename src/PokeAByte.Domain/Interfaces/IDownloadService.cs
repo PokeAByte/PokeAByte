@@ -1,3 +1,4 @@
+using PokeAByte.Domain.Models;
 using PokeAByte.Domain.Models.Mappers;
 
 namespace PokeAByte.Domain.Interfaces;

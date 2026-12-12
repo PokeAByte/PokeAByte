@@ -5,7 +5,7 @@ using PokeAByte.Domain.Models.Mappers;
 
 namespace PokeAByte.Domain;
 
-public class AppSettingsService
+public sealed class AppSettingsService
 {
     private static string _settingsPath = Path.Combine(BuildEnvironment.ConfigurationDirectory, "settings.json");
     private AppSettings _settings;

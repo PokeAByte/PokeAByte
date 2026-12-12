@@ -5,4 +5,4 @@
 /// </summary>
 /// <param name="Key"> The key identifiying the glossary item for resolution. </param>
 /// <param name="Value"> The resolved value of the glossary item. </param>
-public record GlossaryItemModel(ulong Key, object? Value);
+public sealed record GlossaryItemModel(ulong Key, object? Value);

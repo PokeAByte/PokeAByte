@@ -11,7 +11,7 @@ public interface IInstanceService
     Task StopProcessing();
 }
 
-public class InstanceService(
+public sealed class InstanceService(
     ILogger<IInstanceService> logger,
     ILogger<PokeAByteInstance> instanceLogger,
     ScriptConsole scriptConsoleAdapter,

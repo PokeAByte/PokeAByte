@@ -5,7 +5,7 @@ using PokeAByte.Web.Services.Drivers;
 
 namespace PokeAByte.Web.Services.Mapper;
 
-public class MapperClientService(
+public sealed class MapperClientService(
     ILogger<MapperClientService> logger,
     IInstanceService instanceService,
     IMapperService mapperService,

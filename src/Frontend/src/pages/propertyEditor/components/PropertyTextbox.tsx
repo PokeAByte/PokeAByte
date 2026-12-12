@@ -22,7 +22,7 @@ export function getPropertyFieldValue(property: GameProperty<any>|null) {
 
 export type PropertyTextboxProps = {
 	path: string,
-	type: string,
+	type: "checkbox" | "text",
 	isEdit: boolean,
 	isReadonly: boolean,
 	propertyType: GamePropertyType | null,

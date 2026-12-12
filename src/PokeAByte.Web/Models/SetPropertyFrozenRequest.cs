@@ -1,6 +1,6 @@
 ﻿namespace PokeAByte.Web.Models;
 
-public record SetPropertyFrozenRequest
+public sealed record SetPropertyFrozenRequest
 {
     /// <summary>
     /// The path of the property.

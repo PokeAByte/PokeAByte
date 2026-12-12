@@ -49,7 +49,7 @@ export function Dropdown<Value>(props: SelectInputProps<Value, SelectOption<Valu
 				onFocus={handleOnFocus}
 				onBlur={handleBlur}
 				readOnly={props.isReadonly} />
-			<menu role="combobox">
+			<menu role="listbox">
 				<div>
 					{props.options.map((x, index) => 
 						<button role="button" key={index} onClick={() => handleSelection(x)}>

@@ -10,7 +10,7 @@ public interface IDriverService
     Task<IPokeAByteDriver?> TestDrivers();
 }
 
-public class DriverService : IDriverService, IAsyncDisposable
+public sealed class DriverService : IDriverService, IAsyncDisposable
 {
     public static readonly int MaxAttempts = 25;
     private const int MaxPauseMs = 50;

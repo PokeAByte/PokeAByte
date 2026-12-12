@@ -1,6 +1,6 @@
 ﻿namespace PokeAByte.Web.Models;
 
-public record SetPropertyBytesRequest
+public sealed record SetPropertyBytesRequest
 {
     /// <summary>
     /// The path of the property

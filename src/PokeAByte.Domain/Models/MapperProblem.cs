@@ -2,7 +2,7 @@ using PokeAByte.Domain.Interfaces;
 
 namespace PokeAByte.Domain.Models;
 
-public class MapperProblem : IProblemDetails
+public sealed class MapperProblem : IProblemDetails
 {
     public MapperProblem(string title, string detail)
     {

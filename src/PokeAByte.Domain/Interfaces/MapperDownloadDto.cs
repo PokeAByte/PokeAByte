@@ -1,6 +1,6 @@
 ﻿namespace PokeAByte.Domain.Interfaces;
 
-public record MapperDownloadDto(
+public sealed record MapperDownloadDto(
     string RelativeXmlPath,
     string XmlData,
     string RelativeJsPath,

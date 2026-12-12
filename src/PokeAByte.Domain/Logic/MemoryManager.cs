@@ -6,7 +6,7 @@ namespace PokeAByte.Domain.Logic;
 /// <summary>    
 /// Default implementation of the <see cref="IMemoryManager"/> interface.
 /// </summary>
-public class MemoryManager : IMemoryManager
+public sealed class MemoryManager : IMemoryManager
 {
     public MemoryManager(MemoryAddressBlock[] blocksToRead)
     {

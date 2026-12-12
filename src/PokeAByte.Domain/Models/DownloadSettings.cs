@@ -1,6 +1,8 @@
 using System.Text.Json.Serialization;
 
-public record DownloadSettings
+namespace PokeAByte.Domain.Models;
+
+public sealed record DownloadSettings
 {
     [JsonPropertyName("token")]
     public string Token { get; set; } = "";

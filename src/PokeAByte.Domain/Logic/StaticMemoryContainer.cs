@@ -2,7 +2,7 @@ using PokeAByte.Domain.Interfaces;
 
 namespace PokeAByte.Domain.Logic;
 
-public class StaticMemoryContainer : IMemoryNamespace
+public sealed class StaticMemoryContainer : IMemoryNamespace
 {
     private MemoryAddressBlock[] _blocks;
     private uint _offset;

@@ -11,7 +11,7 @@ using PokeAByte.Protocol.BizHawk.PlatformData;
 
 namespace PokeAByte.Protocol.BizHawk;
 
-internal class GameDataProcessor : IDisposable
+internal sealed class GameDataProcessor : IDisposable
 {
     private Label _mainLabel;
     private PlatformEntry _platform;

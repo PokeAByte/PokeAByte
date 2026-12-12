@@ -3,7 +3,7 @@ namespace PokeAByte.Domain.ScriptModules;
 /// <summary>
 /// Game specific utility functions that may be used by a mapper script.
 /// </summary>
-public class PokemonFunctions
+public sealed class PokemonFunctions
 {
     public static byte[] Decrypt(int generation, byte[] data)
     {

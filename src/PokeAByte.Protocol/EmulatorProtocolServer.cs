@@ -12,7 +12,7 @@ public delegate void WriteHandler(WriteInstruction instruction);
 public delegate bool SetupHandler(SetupInstruction instruction);
 public delegate void CloseRequestHandler();
 
-public class EmulatorProtocolServer : IDisposable
+public sealed class EmulatorProtocolServer : IDisposable
 {
     private const int PORT = 55356;
     private bool _disposed;

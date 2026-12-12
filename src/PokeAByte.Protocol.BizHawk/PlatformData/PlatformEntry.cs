@@ -1,6 +1,6 @@
 namespace PokeAByte.Protocol.BizHawk.PlatformData;
 
-internal class PlatformEntry
+internal sealed class PlatformEntry
 {
     internal string SystemId { get; }
 

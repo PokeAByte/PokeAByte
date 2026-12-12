@@ -4,7 +4,7 @@ using PokeAByte.Domain.Interfaces;
 
 namespace PokeAByte.Domain.Test;
 
-public class TestClientNotifier : IClientNotifier
+public sealed class TestClientNotifier : IClientNotifier
 {
     private readonly List<IProblemDetails> errors = [];
 

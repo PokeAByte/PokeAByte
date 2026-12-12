@@ -1,6 +1,6 @@
 namespace PokeAByte.Web.Logger;
 
-internal class LogFileWriter : IDisposable
+internal sealed class LogFileWriter : IDisposable
 {
     private FileStream _stream;
     private StreamWriter _writer;

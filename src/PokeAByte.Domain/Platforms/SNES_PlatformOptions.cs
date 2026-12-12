@@ -2,7 +2,7 @@ using PokeAByte.Domain.Interfaces;
 
 namespace PokeAByte.Domain.Plantforms;
 
-public class SNES_PlatformOptions : IPlatformOptions
+public sealed class SNES_PlatformOptions : IPlatformOptions
 {
     /// <inheritdoc/>
     public EndianTypes EndianType { get; } = EndianTypes.LittleEndian;

@@ -2,7 +2,7 @@
 
 namespace PokeAByte.Domain.Models;
 
-public class AppSettings
+public sealed class AppSettings
 {
     [JsonPropertyName("RETROARCH_LISTEN_IP_ADDRESS")]
     public string RETROARCH_LISTEN_IP_ADDRESS { get; set; } = "127.0.0.1";

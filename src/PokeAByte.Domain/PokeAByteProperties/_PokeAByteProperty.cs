@@ -6,7 +6,7 @@ using PokeAByte.Domain.Logic;
 
 namespace PokeAByte.Domain.PokeAByteProperties;
 
-public partial class PokeAByteProperty : IPokeAByteProperty
+public sealed partial class PokeAByteProperty : IPokeAByteProperty
 {
     private static SearchValues<char> _plainAddressSearch = SearchValues.Create("1234567890 -+");
     private Expression? _addressExpression;

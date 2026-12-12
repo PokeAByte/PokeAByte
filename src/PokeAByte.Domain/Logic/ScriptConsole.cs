@@ -2,7 +2,7 @@
 
 namespace PokeAByte.Domain.Logic;
 
-public record ScriptConsole
+public sealed record ScriptConsole
 {
     private readonly ILogger<ScriptConsole> _logger;
 

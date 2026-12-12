@@ -5,7 +5,7 @@ namespace PokeAByte.Domain.Plantforms;
 /* ===== PlayStation ===== */
 /* http://www.raphnet.net/electronique/psx_adaptor/Playstation.txt */
 /* https://problemkaputt.de/psx-spx.htm */
-public class PSX_PlatformOptions : IPlatformOptions
+public sealed class PSX_PlatformOptions : IPlatformOptions
 {
     /// <inheritdoc/>
     public EndianTypes EndianType { get; } = EndianTypes.BigEndian;

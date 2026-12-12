@@ -5,7 +5,7 @@ using PokeAByte.Web.Services.Mapper;
 
 namespace PokeAByte.Web.Hubs;
 
-public class UpdateHub(IInstanceService instanceService) : Hub
+public sealed class UpdateHub(IInstanceService instanceService) : Hub
 {
     public override Task OnConnectedAsync()
     {
