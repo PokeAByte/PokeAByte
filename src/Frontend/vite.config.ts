@@ -3,7 +3,7 @@ import preact from "@preact/preset-vite";
 import { readFileSync } from 'fs';
 import path from "path";
 
-const webProject = readFileSync("../PokeAByte.Web/PokeAByte.Web.csproj", "utf-8");
+const webProject = readFileSync("../Directory.Build.props", "utf-8");
 const versionPrefix = webProject.match(/(?:<VersionPrefix>)((\d+\.)+\d)/)?.at(1);
 const versionSuffix = webProject.match(/(?:<VersionSuffix>)(.+)(<\/VersionSuffix>)/)?.at(1);
 const version = versionSuffix

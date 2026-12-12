@@ -7,7 +7,7 @@
 		<ArtifactsPath>$(MSBuildThisFileDirectory)artifacts</ArtifactsPath>
 	</PropertyGroup>
 	<PropertyGroup>
-		<VersionPrefix>0.11.4</VersionPrefix>
+		<VersionPrefix>0.11.5</VersionPrefix>
 		<VersionSuffix></VersionSuffix>
 		<TargetFramework>net11.0</TargetFramework>
 		<LangVersion>15</LangVersion>

@@ -1,6 +1,16 @@
-[Version 0.11.3](#0113)  
+[Version 0.11.5](#0115)  
+[Version 0.11.4](#0114)  
 [Version 0.10.3](#0103)  
 [Version 0.9.2](#093)  
+
+# 0.11.5
+
+This is a maintenance release.
+
+- Upgraded the .NET target framework to 11.
+- Updated various packages
+
+Performance should improve a little.
 
 # 0.11.4
 
